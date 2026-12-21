@@ -7,7 +7,7 @@ use '_partial/_homebrew'
 
 property :cask_name, String, regex: %r{^[\w/-]+$}, name_property: true
 property :options, String
-property :install_cask, [true, false], default: true
+property :install_cask, [true, false], default: false
 
 default_action :install
 

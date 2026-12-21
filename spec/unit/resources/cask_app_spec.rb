@@ -23,8 +23,18 @@ describe 'homebrew_cask_app' do
       homebrew_cask_app 'caffeine'
     end
 
-    it { is_expected.to run_execute('tap homebrew/cask') }
+    it { is_expected.not_to run_execute('tap homebrew/cask') }
     it { is_expected.to run_execute('install cask caffeine').with(command: '/opt/homebrew/bin/brew install --cask caffeine') }
+  end
+
+  context 'with an explicit cask tap' do
+    recipe do
+      homebrew_cask_app 'caffeine' do
+        install_cask true
+      end
+    end
+
+    it { is_expected.to run_execute('tap homebrew/cask') }
   end
 
   context 'with options and no cask tap install' do
@@ -54,6 +64,7 @@ describe 'homebrew_cask_app' do
       end
     end
 
+    it { is_expected.not_to run_execute('tap homebrew/cask') }
     it { is_expected.to run_execute('remove cask caffeine').with(command: '/opt/homebrew/bin/brew uninstall --cask caffeine') }
   end
 end

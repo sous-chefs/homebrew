@@ -18,7 +18,7 @@ with Chef Infra's built-in `homebrew_cask` resource.
 | --- | --- | --- | --- |
 | `cask_name` | String | name property | Cask name. |
 | `options` | String | unset | Extra options passed to `brew install --cask`. |
-| `install_cask` | true, false | `true` | Whether to tap `homebrew/cask` before managing the cask. |
+| `install_cask` | true, false | `false` | Set to `true` for older Homebrew installations that require an explicit `homebrew/cask` tap. |
 | `homebrew_path` | String | calculated | Path to the `brew` executable. |
 | `owner` | String | calculated | User that owns the Homebrew installation. |
 
