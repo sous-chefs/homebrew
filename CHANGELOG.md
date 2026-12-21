@@ -5,6 +5,13 @@ This file is used to list changes made in each version of the homebrew cookbook.
 Standardise files with files in sous-chefs/repo-management
 Standardise files with files in sous-chefs/repo-management
 
+## [7.0.1](https://github.com/sous-chefs/homebrew/compare/v7.0.0...v7.0.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* use built-in cask support by default ([0e0362b](https://github.com/sous-chefs/homebrew/commit/0e0362b3f9251414b1aa0e79826c0c1e795bc6a3))
+
 ## [7.0.0](https://github.com/sous-chefs/homebrew/compare/v6.0.3...v7.0.0) (2026-06-02)
 
 
